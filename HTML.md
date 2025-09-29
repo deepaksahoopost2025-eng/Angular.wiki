@@ -102,6 +102,7 @@ HTML is used to:
 <hr>
 <h3>✅ Some Common HTML Tags and Their Purpose:</h3>
 
+<html><head></head><body>
 Tag | Meaning | Example Usage
 -- | -- | --
 <h1> to <h6> | Headings (h1 = largest) | <h1>Main Title</h1>
@@ -113,6 +114,7 @@ Tag | Meaning | Example Usage
 <span> | Inline section of text | <span>highlighted text</span>
 <br> | Line break (self-closing) | Line 1<br>Line 2
 
+</body></html>
 
 <hr>
 <h3>🧩 Void Elements (No Closing Tag)</h3>
